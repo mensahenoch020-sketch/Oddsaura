@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-23T13:38:18.291Z",
+  "generatedAt": "2026-11-30T14:24:47.428Z",
   "requirements": {
     "long": 20,
     "recent": 8,
     "venue": 4
   },
-  "matches": 112761,
-  "competitionCount": 194,
-  "teamCount": 6264,
-  "teamsMeetingLongRequirement": 2170,
+  "matches": 113641,
+  "competitionCount": 196,
+  "teamCount": 6278,
+  "teamsMeetingLongRequirement": 2175,
   "priorityFamilies": [
     {
       "id": "NATIONS_LEAGUE",
@@ -32,20 +32,20 @@
     {
       "id": "INTERNATIONAL_FRIENDLY",
       "label": "International friendlies",
-      "matches": 908,
-      "teams": 303,
+      "matches": 927,
+      "teams": 313,
       "competitions": 3,
       "firstKickoff": "2024-10-10T09:30:00.000Z",
-      "lastKickoff": "2026-11-17T23:30:00.000Z"
+      "lastKickoff": "2026-11-30T09:00:00.000Z"
     },
     {
       "id": "CLUB_FRIENDLY",
       "label": "Club friendlies",
-      "matches": 953,
-      "teams": 1035,
+      "matches": 959,
+      "teams": 1042,
       "competitions": 1,
       "firstKickoff": "2024-11-15T17:00:00.000Z",
-      "lastKickoff": "2026-11-21T10:00:00.000Z"
+      "lastKickoff": "2026-11-30T02:00:00.000Z"
     }
   ],
   "competitions": [
@@ -53,265 +53,265 @@
       "id": "scoped-ncaa-women-s-soccer-usa-ncaa-w-1",
       "name": "NCAA Women's Soccer",
       "country": "USA",
-      "matches": 7011,
+      "matches": 7027,
       "teams": 863,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T16:00:00.000Z",
-      "lastKickoff": "2026-11-22T03:00:00.000Z"
+      "lastKickoff": "2026-11-28T01:00:00.000Z"
     },
     {
       "id": "eng-2",
       "name": "Championship",
       "country": "England",
-      "matches": 5149,
+      "matches": 5201,
       "teams": 68,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-02T19:45:00.000Z",
-      "lastKickoff": "2026-11-22T12:00:00.000Z"
+      "lastKickoff": "2026-11-29T12:00:00.000Z"
     },
     {
       "id": "eng-3",
       "name": "League One",
       "country": "England",
-      "matches": 5003,
+      "matches": 5041,
       "teams": 80,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-03T15:00:00.000Z",
-      "lastKickoff": "2026-11-21T15:00:00.000Z"
+      "lastKickoff": "2026-11-28T15:00:00.000Z"
     },
     {
       "id": "eng-4",
       "name": "League Two",
       "country": "England",
-      "matches": 4907,
+      "matches": 4942,
       "teams": 68,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-03T12:30:00.000Z",
-      "lastKickoff": "2026-11-21T15:00:00.000Z"
+      "lastKickoff": "2026-11-28T15:00:00.000Z"
     },
     {
       "id": "usa-ncaa-m-1",
       "name": "NCAA Men's Soccer",
       "country": "USA",
-      "matches": 4171,
+      "matches": 4178,
       "teams": 553,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T18:00:00.000Z",
-      "lastKickoff": "2026-11-23T00:00:00.000Z"
+      "lastKickoff": "2026-11-30T02:00:00.000Z"
     },
     {
       "id": "esp-2",
       "name": "Segunda División",
       "country": "Spain",
-      "matches": 3896,
+      "matches": 3915,
       "teams": 56,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-17T17:00:00.000Z",
-      "lastKickoff": "2026-11-22T20:00:00.000Z"
+      "lastKickoff": "2026-11-29T20:00:00.000Z"
     },
     {
       "id": "esp.1",
       "name": "La Liga",
       "country": "Spain",
-      "matches": 3341,
+      "matches": 3365,
       "teams": 42,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-16T20:00:00.000Z",
-      "lastKickoff": "2026-11-22T20:00:00.000Z"
+      "lastKickoff": "2026-11-29T20:00:00.000Z"
     },
     {
       "id": "eng.1",
       "name": "Premier League",
       "country": "England",
-      "matches": 2982,
+      "matches": 3002,
       "teams": 36,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-09T20:00:00.000Z",
-      "lastKickoff": "2026-11-22T16:30:00.000Z"
+      "lastKickoff": "2026-11-29T16:30:00.000Z"
     },
     {
       "id": "tur.1",
       "name": "Süper Lig",
       "country": "Türkiye",
-      "matches": 2960,
+      "matches": 2976,
       "teams": 43,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-16T18:30:00.000Z",
-      "lastKickoff": "2026-11-22T16:00:00.000Z"
+      "lastKickoff": "2026-11-29T16:00:00.000Z"
     },
     {
       "id": "ita.1",
       "name": "Serie A",
       "country": "Italy",
-      "matches": 2932,
+      "matches": 2943,
       "teams": 33,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-24T17:00:00.000Z",
-      "lastKickoff": "2026-11-22T19:45:00.000Z"
+      "lastKickoff": "2026-11-29T19:45:00.000Z"
     },
     {
       "id": "fra-2",
       "name": "Ligue 2",
       "country": "France",
-      "matches": 2924,
+      "matches": 2932,
       "teams": 50,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-07-26T19:00:00.000Z",
-      "lastKickoff": "2026-11-21T19:00:00.000Z"
+      "lastKickoff": "2026-11-23T19:45:00.000Z"
     },
     {
       "id": "ger-2",
       "name": "2. Bundesliga",
       "country": "Germany",
-      "matches": 2886,
+      "matches": 2912,
       "teams": 56,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-07-26T19:30:00.000Z",
-      "lastKickoff": "2026-11-22T12:30:00.000Z"
+      "lastKickoff": "2026-11-29T12:30:00.000Z"
     },
     {
       "id": "ita-2",
       "name": "Serie B",
       "country": "Italy",
-      "matches": 2860,
+      "matches": 2884,
       "teams": 51,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-23T20:00:00.000Z",
-      "lastKickoff": "2026-11-22T16:15:00.000Z"
+      "lastKickoff": "2026-11-29T18:30:00.000Z"
     },
     {
       "id": "bel-1",
       "name": "Belgian Pro League",
       "country": "Belgium",
-      "matches": 2824,
+      "matches": 2850,
       "teams": 39,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-07-26T19:30:00.000Z",
-      "lastKickoff": "2026-11-22T18:15:00.000Z"
+      "lastKickoff": "2026-11-29T18:15:00.000Z"
     },
     {
       "id": "ger.1",
       "name": "Bundesliga",
       "country": "Germany",
-      "matches": 2790,
+      "matches": 2815,
       "teams": 42,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-16T19:30:00.000Z",
-      "lastKickoff": "2026-11-22T16:30:00.000Z"
+      "lastKickoff": "2026-11-29T18:30:00.000Z"
     },
     {
       "id": "fra.1",
       "name": "Ligue 1",
       "country": "France",
-      "matches": 2763,
+      "matches": 2779,
       "teams": 39,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-09T19:45:00.000Z",
-      "lastKickoff": "2026-11-22T19:45:00.000Z"
+      "lastKickoff": "2026-11-29T19:45:00.000Z"
     },
     {
       "id": "ned.1",
       "name": "Eredivisie",
       "country": "Netherlands",
-      "matches": 2598,
+      "matches": 2617,
       "teams": 34,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-02T19:00:00.000Z",
-      "lastKickoff": "2026-11-22T15:45:00.000Z"
+      "lastKickoff": "2026-11-29T19:00:00.000Z"
     },
     {
       "id": "por.1",
       "name": "Primeira Liga",
       "country": "Portugal",
-      "matches": 2520,
+      "matches": 2531,
       "teams": 35,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-09T20:30:00.000Z",
-      "lastKickoff": "2026-11-08T20:30:00.000Z"
+      "lastKickoff": "2026-11-29T20:30:00.000Z"
     },
     {
       "id": "gre-1",
       "name": "Greek Super League",
       "country": "Greece",
-      "matches": 2030,
+      "matches": 2045,
       "teams": 28,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-24T17:00:00.000Z",
-      "lastKickoff": "2026-11-22T17:30:00.000Z"
+      "lastKickoff": "2026-11-29T19:00:00.000Z"
     },
     {
       "id": "sco-1",
       "name": "Scottish Premiership",
       "country": "Scotland",
-      "matches": 1710,
+      "matches": 1720,
       "teams": 16,
       "sources": [
         "espn-global-json",
         "football-data-historical"
       ],
       "firstKickoff": "2019-08-03T15:00:00.000Z",
-      "lastKickoff": "2026-11-21T20:00:00.000Z"
+      "lastKickoff": "2026-11-29T15:00:00.000Z"
     },
     {
       "id": "sco-2",
       "name": "Scottish Championship",
       "country": "Scotland",
-      "matches": 1634,
+      "matches": 1637,
       "teams": 31,
       "sources": [
         "espn-global-json",
@@ -324,121 +324,121 @@
       "id": "arg-2",
       "name": "Nacional B de Argentina",
       "country": "Argentina",
-      "matches": 1429,
+      "matches": 1433,
       "teams": 45,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T17:00:00.000Z",
-      "lastKickoff": "2026-11-23T00:00:00.000Z"
+      "lastKickoff": "2026-11-28T23:00:00.000Z"
     },
     {
       "id": "eng-5",
       "name": "English Conference",
       "country": "England",
-      "matches": 1212,
+      "matches": 1235,
       "teams": 35,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-17T18:45:00.000Z",
-      "lastKickoff": "2026-11-21T17:30:00.000Z"
+      "lastKickoff": "2026-11-28T17:30:00.000Z"
     },
     {
       "id": "arg-1",
       "name": "Argentine Primera División",
       "country": "Argentina",
-      "matches": 1182,
+      "matches": 1187,
       "teams": 32,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T18:00:00.000Z",
-      "lastKickoff": "2026-11-23T01:00:00.000Z"
+      "lastKickoff": "2026-11-29T23:30:00.000Z"
     },
     {
       "id": "usa-1",
       "name": "MLS",
       "country": "",
-      "matches": 1174,
+      "matches": 1183,
       "teams": 32,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T23:15:00.000Z",
-      "lastKickoff": "2026-11-23T01:30:00.000Z"
+      "lastKickoff": "2026-11-29T04:00:00.000Z"
     },
     {
       "id": "arg-3",
       "name": "Primera División B de Argentina",
       "country": "Argentina",
-      "matches": 991,
+      "matches": 993,
       "teams": 30,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T16:30:00.000Z",
-      "lastKickoff": "2026-11-21T18:00:00.000Z"
+      "lastKickoff": "2026-11-29T20:00:00.000Z"
     },
     {
       "id": "col-1",
       "name": "Colombian Fútbol Profesional",
       "country": "Colombia",
-      "matches": 969,
+      "matches": 977,
       "teams": 23,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T23:30:00.000Z",
-      "lastKickoff": "2026-11-22T01:15:00.000Z"
+      "lastKickoff": "2026-11-29T23:30:00.000Z"
     },
     {
       "id": "club-friendly",
       "name": "Club Friendly",
       "country": "",
-      "matches": 953,
-      "teams": 1035,
+      "matches": 959,
+      "teams": 1042,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-11-15T17:00:00.000Z",
-      "lastKickoff": "2026-11-21T10:00:00.000Z"
+      "lastKickoff": "2026-11-30T02:00:00.000Z"
     },
     {
       "id": "bra-2",
       "name": "Brasileirao B",
       "country": "Brazil",
-      "matches": 873,
+      "matches": 875,
       "teams": 33,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T19:00:00.000Z",
-      "lastKickoff": "2026-11-22T21:30:00.000Z"
+      "lastKickoff": "2026-11-28T23:00:00.000Z"
     },
     {
       "id": "bra-1",
       "name": "Brazilian Futebol",
       "country": "Brazil",
-      "matches": 863,
+      "matches": 874,
       "teams": 27,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T19:00:00.000Z",
-      "lastKickoff": "2026-11-22T22:30:00.000Z"
+      "lastKickoff": "2026-11-29T22:30:00.000Z"
     },
     {
       "id": "ned-2",
       "name": "Dutch Eerste Divisie",
       "country": "",
-      "matches": 858,
+      "matches": 862,
       "teams": 25,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-16T18:00:00.000Z",
-      "lastKickoff": "2026-11-21T15:30:00.000Z"
+      "lastKickoff": "2026-11-29T15:45:00.000Z"
     },
     {
       "id": "usa-usl-1",
@@ -456,25 +456,25 @@
       "id": "jpn-1",
       "name": "Japanese J League",
       "country": "Japan",
-      "matches": 816,
+      "matches": 833,
       "teams": 26,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-18T10:00:00.000Z",
-      "lastKickoff": "2026-11-21T07:00:00.000Z"
+      "lastKickoff": "2026-11-29T07:00:00.000Z"
     },
     {
       "id": "mex-1",
       "name": "Mexican Liga MX",
       "country": "",
-      "matches": 761,
+      "matches": 769,
       "teams": 19,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-18T01:00:00.000Z",
-      "lastKickoff": "2026-11-23T01:10:00.000Z"
+      "lastKickoff": "2026-11-30T03:00:00.000Z"
     },
     {
       "id": "eng-fa-qual",
@@ -489,52 +489,52 @@
       "lastKickoff": "2026-10-20T18:45:00.000Z"
     },
     {
-      "id": "per-1",
-      "name": "Peruvian Primera Profesional",
-      "country": "Peru",
-      "matches": 697,
-      "teams": 24,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2024-09-15T18:00:00.000Z",
-      "lastKickoff": "2026-11-22T20:00:00.000Z"
-    },
-    {
       "id": "ksa.1",
       "name": "Saudi Pro League",
       "country": "",
-      "matches": 690,
+      "matches": 699,
       "teams": 24,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T15:20:00.000Z",
-      "lastKickoff": "2026-11-20T17:30:00.000Z"
+      "lastKickoff": "2026-11-28T17:30:00.000Z"
+    },
+    {
+      "id": "per-1",
+      "name": "Peruvian Primera Profesional",
+      "country": "Peru",
+      "matches": 698,
+      "teams": 24,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2024-09-15T18:00:00.000Z",
+      "lastKickoff": "2026-11-29T20:00:00.000Z"
     },
     {
       "id": "uru-1",
       "name": "Liga AUF Uruguaya",
       "country": "Uruguay",
-      "matches": 689,
+      "matches": 690,
       "teams": 21,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T16:30:00.000Z",
-      "lastKickoff": "2026-11-20T19:30:00.000Z"
+      "lastKickoff": "2026-11-27T23:30:00.000Z"
     },
     {
       "id": "ecu-1",
       "name": "Ecuadoran Primera A",
       "country": "Ecuador",
-      "matches": 677,
+      "matches": 683,
       "teams": 20,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T17:30:00.000Z",
-      "lastKickoff": "2026-11-22T21:30:00.000Z"
+      "lastKickoff": "2026-11-28T21:30:00.000Z"
     },
     {
       "id": "fifa-friendly",
@@ -552,49 +552,49 @@
       "id": "slv-1",
       "name": "Primera División de El Salvador",
       "country": "El Salvador",
-      "matches": 621,
+      "matches": 625,
       "teams": 16,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T21:00:00.000Z",
-      "lastKickoff": "2026-11-22T21:00:00.000Z"
+      "lastKickoff": "2026-11-29T01:30:00.000Z"
     },
     {
       "id": "gua-1",
       "name": "Liga Nacional de Guatemala",
       "country": "Guatemala",
-      "matches": 609,
+      "matches": 616,
       "teams": 16,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T21:00:00.000Z",
-      "lastKickoff": "2026-11-23T01:10:00.000Z"
+      "lastKickoff": "2026-11-28T21:00:00.000Z"
     },
     {
       "id": "par-1",
       "name": "Primera División de Paraguay",
       "country": "Paraguay",
-      "matches": 577,
+      "matches": 583,
       "teams": 16,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T22:30:00.000Z",
-      "lastKickoff": "2026-11-22T21:00:00.000Z"
+      "lastKickoff": "2026-11-29T23:00:00.000Z"
     },
     {
       "id": "bol-1",
       "name": "Bolivian Liga Profesional",
       "country": "Bolivia",
-      "matches": 572,
+      "matches": 580,
       "teams": 19,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T19:00:00.000Z",
-      "lastKickoff": "2026-11-22T23:30:00.000Z"
+      "lastKickoff": "2026-11-29T23:30:00.000Z"
     },
     {
       "id": "esp-w-1",
@@ -612,37 +612,37 @@
       "id": "mex-2",
       "name": "Mexican Ascenso MX",
       "country": "Mexico",
-      "matches": 558,
+      "matches": 559,
       "teams": 19,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T18:00:00.000Z",
-      "lastKickoff": "2026-11-22T02:00:00.000Z"
-    },
-    {
-      "id": "rus-1",
-      "name": "Russian Premier League",
-      "country": "Russia",
-      "matches": 537,
-      "teams": 19,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2024-09-15T11:15:00.000Z",
-      "lastKickoff": "2026-11-22T16:00:00.000Z"
+      "lastKickoff": "2026-11-29T03:00:00.000Z"
     },
     {
       "id": "swe-1",
       "name": "Swedish Allsvenskanliga",
       "country": "Sweden",
-      "matches": 537,
+      "matches": 545,
       "teams": 19,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T12:00:00.000Z",
-      "lastKickoff": "2026-11-22T15:30:00.000Z"
+      "lastKickoff": "2026-11-29T14:00:00.000Z"
+    },
+    {
+      "id": "rus-1",
+      "name": "Russian Premier League",
+      "country": "Russia",
+      "matches": 544,
+      "teams": 19,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2024-09-15T11:15:00.000Z",
+      "lastKickoff": "2026-11-29T16:45:00.000Z"
     },
     {
       "id": "usa-usl-l1",
@@ -660,37 +660,49 @@
       "id": "nor-1",
       "name": "Norwegian Tippeligaen",
       "country": "Norway",
-      "matches": 526,
+      "matches": 533,
       "teams": 20,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T12:30:00.000Z",
-      "lastKickoff": "2026-11-22T18:15:00.000Z"
+      "lastKickoff": "2026-11-29T18:15:00.000Z"
     },
     {
       "id": "rsa-1",
       "name": "South African Premier",
       "country": "South Africa",
-      "matches": 525,
+      "matches": 533,
       "teams": 21,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T13:00:00.000Z",
-      "lastKickoff": "2026-10-31T18:15:00.000Z"
+      "lastKickoff": "2026-11-29T16:00:00.000Z"
     },
     {
       "id": "ven-1",
       "name": "Primera División de Venezuela",
       "country": "Venezuela",
-      "matches": 522,
+      "matches": 523,
       "teams": 17,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T21:00:00.000Z",
-      "lastKickoff": "2026-11-22T21:00:00.000Z"
+      "lastKickoff": "2026-11-29T22:30:00.000Z"
+    },
+    {
+      "id": "chi-1",
+      "name": "Chilean Primera División",
+      "country": "Chile",
+      "matches": 522,
+      "teams": 20,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2024-09-15T15:30:00.000Z",
+      "lastKickoff": "2026-11-29T23:30:00.000Z"
     },
     {
       "id": "chn-1",
@@ -703,18 +715,6 @@
       ],
       "firstKickoff": "2024-09-15T11:00:00.000Z",
       "lastKickoff": "2026-11-08T07:30:00.000Z"
-    },
-    {
-      "id": "chi-1",
-      "name": "Chilean Primera División",
-      "country": "Chile",
-      "matches": 514,
-      "teams": 20,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2024-09-15T15:30:00.000Z",
-      "lastKickoff": "2026-11-22T23:30:00.000Z"
     },
     {
       "id": "uefa-europa-conf-qual",
@@ -732,25 +732,25 @@
       "id": "hon-1",
       "name": "Primera División de Honduras",
       "country": "",
-      "matches": 504,
+      "matches": 510,
       "teams": 15,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T21:00:00.000Z",
-      "lastKickoff": "2026-11-23T01:30:00.000Z"
+      "lastKickoff": "2026-11-30T02:00:00.000Z"
     },
     {
       "id": "crc-1",
       "name": "Primera División de Costa Rica",
       "country": "Costa Rica",
-      "matches": 499,
+      "matches": 504,
       "teams": 15,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T17:00:00.000Z",
-      "lastKickoff": "2026-11-22T22:00:00.000Z"
+      "lastKickoff": "2026-11-29T01:00:00.000Z"
     },
     {
       "id": "usa-nwsl",
@@ -768,85 +768,85 @@
       "id": "uefa-champions",
       "name": "UEFA Champions League",
       "country": "",
-      "matches": 450,
+      "matches": 468,
       "teams": 65,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-17T16:45:00.000Z",
-      "lastKickoff": "2026-11-04T20:00:00.000Z"
+      "lastKickoff": "2026-11-25T20:00:00.000Z"
     },
     {
       "id": "uefa-europa",
       "name": "UEFA Europa League",
       "country": "",
-      "matches": 450,
+      "matches": 468,
       "teams": 78,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-25T16:45:00.000Z",
-      "lastKickoff": "2026-11-05T20:00:00.000Z"
+      "lastKickoff": "2026-11-26T20:00:00.000Z"
     },
     {
       "id": "aut-1",
       "name": "Austrian Bundesliga",
       "country": "Austria",
-      "matches": 437,
+      "matches": 443,
       "teams": 14,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T12:30:00.000Z",
-      "lastKickoff": "2026-11-22T16:00:00.000Z"
+      "lastKickoff": "2026-11-29T16:00:00.000Z"
     },
     {
       "id": "den-1",
       "name": "Danish SAS-Ligaen",
       "country": "Denmark",
-      "matches": 427,
+      "matches": 432,
       "teams": 15,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-15T12:00:00.000Z",
-      "lastKickoff": "2026-11-22T17:00:00.000Z"
-    },
-    {
-      "id": "aus-1",
-      "name": "Australian A-League",
-      "country": "Australia",
-      "matches": 367,
-      "teams": 13,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2024-10-18T08:35:00.000Z",
-      "lastKickoff": "2026-11-22T02:00:00.000Z"
+      "lastKickoff": "2026-11-29T17:00:00.000Z"
     },
     {
       "id": "uefa-europa-conf",
       "name": "UEFA Europa Conference",
       "country": "",
-      "matches": 360,
-      "teams": 90,
+      "matches": 378,
+      "teams": 91,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-10-02T14:30:00.000Z",
-      "lastKickoff": "2026-11-05T20:00:00.000Z"
+      "lastKickoff": "2026-11-26T20:00:00.000Z"
+    },
+    {
+      "id": "aus-1",
+      "name": "Australian A-League",
+      "country": "Australia",
+      "matches": 369,
+      "teams": 13,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2024-10-18T08:35:00.000Z",
+      "lastKickoff": "2026-11-28T08:40:00.000Z"
     },
     {
       "id": "scoped-women-s-fa-cup-eng-w-fa",
       "name": "Women's FA Cup",
       "country": "England",
-      "matches": 347,
+      "matches": 348,
       "teams": 199,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-11-03T13:00:00.000Z",
-      "lastKickoff": "2026-11-22T13:00:00.000Z"
+      "lastKickoff": "2026-11-29T13:00:00.000Z"
     },
     {
       "id": "scoped-fa-women-s-super-league-eng-w-1",
@@ -900,13 +900,13 @@
       "id": "conmebol-libertadores",
       "name": "CONMEBOL Libertadores",
       "country": "",
-      "matches": 321,
+      "matches": 322,
       "teams": 71,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-18T00:30:00.000Z",
-      "lastKickoff": "2026-10-23T00:30:00.000Z"
+      "lastKickoff": "2026-11-28T20:00:00.000Z"
     },
     {
       "id": "ned-w-1",
@@ -924,25 +924,25 @@
       "id": "eng-trophy",
       "name": "Johnstone's Paint Trophy",
       "country": "England",
-      "matches": 311,
+      "matches": 315,
       "teams": 78,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-17T18:00:00.000Z",
-      "lastKickoff": "2026-11-17T19:00:00.000Z"
+      "lastKickoff": "2026-11-25T19:00:00.000Z"
     },
     {
       "id": "cup",
       "name": "AFC Champions League Two",
       "country": "",
-      "matches": 298,
+      "matches": 314,
       "teams": 79,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-17T16:00:00.000Z",
-      "lastKickoff": "2026-11-05T12:15:00.000Z"
+      "lastKickoff": "2026-11-26T12:15:00.000Z"
     },
     {
       "id": "scoped-uefa-european-under-21-championship-qualifying-uefa-euro-u21-qual",
@@ -969,6 +969,18 @@
       "lastKickoff": "2026-11-22T04:00:00.000Z"
     },
     {
+      "id": "ind-1",
+      "name": "Indian Super League",
+      "country": "",
+      "matches": 286,
+      "teams": 16,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2024-09-15T14:00:00.000Z",
+      "lastKickoff": "2026-11-29T14:00:00.000Z"
+    },
+    {
       "id": "eng-fa",
       "name": "English FA Cup",
       "country": "England",
@@ -993,40 +1005,52 @@
       "lastKickoff": "2026-11-08T20:00:00.000Z"
     },
     {
-      "id": "ind-1",
-      "name": "Indian Super League",
-      "country": "",
-      "matches": 281,
-      "teams": 16,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2024-09-15T14:00:00.000Z",
-      "lastKickoff": "2026-11-22T14:00:00.000Z"
-    },
-    {
       "id": "sco-challenge",
       "name": "Scottish League Challenge Cup",
       "country": "Scotland",
-      "matches": 271,
+      "matches": 279,
       "teams": 51,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-17T18:45:00.000Z",
-      "lastKickoff": "2026-11-03T19:45:00.000Z"
+      "lastKickoff": "2026-11-24T19:45:00.000Z"
     },
     {
       "id": "champions",
       "name": "AFC Champions League",
       "country": "",
-      "matches": 265,
+      "matches": 275,
       "teams": 53,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-09-16T16:00:00.000Z",
-      "lastKickoff": "2026-11-04T12:15:00.000Z"
+      "lastKickoff": "2026-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "sco-tennents",
+      "name": "Scottish Cup",
+      "country": "Scotland",
+      "matches": 273,
+      "teams": 124,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2024-09-27T18:30:00.000Z",
+      "lastKickoff": "2026-11-28T15:00:00.000Z"
+    },
+    {
+      "id": "fra-coupe-de-france",
+      "name": "French Coupe de France",
+      "country": "",
+      "matches": 263,
+      "teams": 237,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2024-12-20T19:45:00.000Z",
+      "lastKickoff": "2026-11-29T15:00:00.000Z"
     },
     {
       "id": "por-taca-portugal",
@@ -1053,76 +1077,64 @@
       "lastKickoff": "2026-11-17T19:45:00.000Z"
     },
     {
-      "id": "sco-tennents",
-      "name": "Scottish Cup",
-      "country": "Scotland",
-      "matches": 253,
-      "teams": 124,
+      "id": "scoped-women-s-international-friendly-fifa-friendly-w",
+      "name": "Women's International Friendly",
+      "country": "",
+      "matches": 258,
+      "teams": 105,
       "sources": [
         "espn-global-json"
       ],
-      "firstKickoff": "2024-09-27T18:30:00.000Z",
-      "lastKickoff": "2026-10-31T15:00:00.000Z"
+      "firstKickoff": "2024-10-24T23:30:00.000Z",
+      "lastKickoff": "2026-11-30T09:00:00.000Z"
     },
     {
       "id": "chi-copa-chi",
       "name": "Copa Chile",
       "country": "Chile",
-      "matches": 250,
+      "matches": 251,
       "teams": 33,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-10-09T19:00:00.000Z",
-      "lastKickoff": "2026-11-05T22:00:00.000Z"
-    },
-    {
-      "id": "scoped-women-s-international-friendly-fifa-friendly-w",
-      "name": "Women's International Friendly",
-      "country": "",
-      "matches": 239,
-      "teams": 95,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2024-10-24T23:30:00.000Z",
-      "lastKickoff": "2026-11-10T14:30:00.000Z"
-    },
-    {
-      "id": "fra-coupe-de-france",
-      "name": "French Coupe de France",
-      "country": "",
-      "matches": 217,
-      "teams": 236,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2024-12-20T19:45:00.000Z",
-      "lastKickoff": "2026-11-15T14:45:00.000Z"
+      "lastKickoff": "2026-11-24T22:00:00.000Z"
     },
     {
       "id": "caf-champions",
       "name": "CAF Champions League",
       "country": "",
-      "matches": 214,
+      "matches": 222,
       "teams": 70,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-11-26T13:00:00.000Z",
-      "lastKickoff": "2026-10-25T17:00:00.000Z"
+      "lastKickoff": "2026-11-29T19:00:00.000Z"
     },
     {
       "id": "bol-copa",
       "name": "Copa Bolivia",
       "country": "Bolivia",
-      "matches": 209,
+      "matches": 210,
       "teams": 17,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2025-04-29T19:00:00.000Z",
-      "lastKickoff": "2026-11-18T23:30:00.000Z"
+      "lastKickoff": "2026-11-25T23:00:00.000Z"
+    },
+    {
+      "id": "caf-confed",
+      "name": "CAF Confederation Cup",
+      "country": "",
+      "matches": 206,
+      "teams": 76,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2024-11-27T13:00:00.000Z",
+      "lastKickoff": "2026-11-29T19:00:00.000Z"
     },
     {
       "id": "eng-league-cup",
@@ -1147,18 +1159,6 @@
       ],
       "firstKickoff": "2025-03-21T17:00:00.000Z",
       "lastKickoff": "2026-03-31T18:45:00.000Z"
-    },
-    {
-      "id": "caf-confed",
-      "name": "CAF Confederation Cup",
-      "country": "",
-      "matches": 199,
-      "teams": 76,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2024-11-27T13:00:00.000Z",
-      "lastKickoff": "2026-10-25T19:00:00.000Z"
     },
     {
       "id": "sco-cis",
@@ -1209,6 +1209,18 @@
       "lastKickoff": "2026-10-29T20:00:00.000Z"
     },
     {
+      "id": "usa-w-usl-1",
+      "name": "USL Super League",
+      "country": "USA",
+      "matches": 185,
+      "teams": 9,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2025-08-23T23:00:00.000Z",
+      "lastKickoff": "2026-11-28T23:00:00.000Z"
+    },
+    {
       "id": "scoped-fifa-women-s-world-cup-qualifying-uefa-fifa-wworldq-uefa",
       "name": "FIFA Women's World Cup Qualifying - UEFA",
       "country": "",
@@ -1231,18 +1243,6 @@
       ],
       "firstKickoff": "2025-07-08T15:00:00.000Z",
       "lastKickoff": "2026-08-26T19:00:00.000Z"
-    },
-    {
-      "id": "usa-w-usl-1",
-      "name": "USL Super League",
-      "country": "USA",
-      "matches": 180,
-      "teams": 9,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2025-08-23T23:00:00.000Z",
-      "lastKickoff": "2026-11-22T01:30:00.000Z"
     },
     {
       "id": "scoped-uefa-women-s-champions-league-uefa-wchampions",
@@ -1303,6 +1303,18 @@
       ],
       "firstKickoff": "2025-02-21T10:30:00.000Z",
       "lastKickoff": "2025-12-02T18:00:00.000Z"
+    },
+    {
+      "id": "scoped-u-17-world-cup-fifa-world-u17",
+      "name": "U-17 World Cup",
+      "country": "",
+      "matches": 168,
+      "teams": 66,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2025-11-03T12:30:00.000Z",
+      "lastKickoff": "2026-11-27T16:00:00.000Z"
     },
     {
       "id": "uefa-europa-qual",
@@ -1401,18 +1413,6 @@
       "lastKickoff": "2026-03-08T21:00:00.000Z"
     },
     {
-      "id": "scoped-u-17-world-cup-fifa-world-u17",
-      "name": "U-17 World Cup",
-      "country": "",
-      "matches": 136,
-      "teams": 66,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2025-11-03T12:30:00.000Z",
-      "lastKickoff": "2026-11-22T15:30:00.000Z"
-    },
-    {
       "id": "concacaf-central-american-cup",
       "name": "Central American Cup",
       "country": "",
@@ -1464,13 +1464,13 @@
       "id": "esp-copa-de-la-reina",
       "name": "Spanish Copa de la Reina",
       "country": "Spain",
-      "matches": 113,
+      "matches": 114,
       "teams": 57,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-10-01T14:45:00.000Z",
-      "lastKickoff": "2026-11-19T18:00:00.000Z"
+      "lastKickoff": "2026-11-25T18:00:00.000Z"
     },
     {
       "id": "fifa-world",
@@ -1833,6 +1833,18 @@
       "lastKickoff": "2026-10-06T18:00:00.000Z"
     },
     {
+      "id": "ind-2",
+      "name": "Indian Football League",
+      "country": "",
+      "matches": 26,
+      "teams": 11,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2026-10-30T13:00:00.000Z",
+      "lastKickoff": "2026-11-30T10:30:00.000Z"
+    },
+    {
       "id": "scoped-copa-america-femenina-conmebol-america-femenina",
       "name": "Copa América Femenina",
       "country": "",
@@ -1867,18 +1879,6 @@
       ],
       "firstKickoff": "2025-06-04T13:00:00.000Z",
       "lastKickoff": "2025-06-15T13:00:00.000Z"
-    },
-    {
-      "id": "ind-2",
-      "name": "Indian Football League",
-      "country": "",
-      "matches": 20,
-      "teams": 11,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2026-10-30T13:00:00.000Z",
-      "lastKickoff": "2026-11-20T13:00:00.000Z"
     },
     {
       "id": "fifa-worldq-ofc",
@@ -2001,6 +2001,18 @@
       "lastKickoff": "2025-12-22T19:00:00.000Z"
     },
     {
+      "id": "nor-1-promotion-relegation",
+      "name": "Norwegian Eliteserien Pro/Rel",
+      "country": "Norway",
+      "matches": 6,
+      "teams": 6,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2024-12-05T17:30:00.000Z",
+      "lastKickoff": "2026-11-29T13:30:00.000Z"
+    },
+    {
       "id": "global-pinatar-cup",
       "name": "Pinatar Cup",
       "country": "",
@@ -2025,28 +2037,16 @@
       "lastKickoff": "2026-01-11T19:00:00.000Z"
     },
     {
-      "id": "nor-1-promotion-relegation",
-      "name": "Norwegian Eliteserien Pro/Rel",
-      "country": "Norway",
-      "matches": 5,
-      "teams": 5,
-      "sources": [
-        "espn-global-json"
-      ],
-      "firstKickoff": "2024-12-05T17:30:00.000Z",
-      "lastKickoff": "2026-11-22T12:30:00.000Z"
-    },
-    {
       "id": "swe-1-promotion-relegation",
       "name": "Swedish Allsvenskan Pro/Rel",
       "country": "Sweden",
-      "matches": 5,
+      "matches": 6,
       "teams": 6,
       "sources": [
         "espn-global-json"
       ],
       "firstKickoff": "2024-11-21T18:00:00.000Z",
-      "lastKickoff": "2026-11-21T12:00:00.000Z"
+      "lastKickoff": "2026-11-28T12:00:00.000Z"
     },
     {
       "id": "ger-2-promotion-relegation",
@@ -2133,6 +2133,18 @@
       "lastKickoff": "2026-01-22T00:30:00.000Z"
     },
     {
+      "id": "scoped-concacaf-womens-championship-concacaf-womens-championship",
+      "name": "concacaf.womens.championship",
+      "country": "",
+      "matches": 4,
+      "teams": 8,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2026-11-27T22:00:00.000Z",
+      "lastKickoff": "2026-11-28T21:30:00.000Z"
+    },
+    {
       "id": "conmebol-recopa",
       "name": "Recopa Sudamericana",
       "country": "",
@@ -2203,6 +2215,18 @@
       ],
       "firstKickoff": "2025-01-05T16:30:00.000Z",
       "lastKickoff": "2026-08-16T18:45:00.000Z"
+    },
+    {
+      "id": "fifa-wwcq-ply",
+      "name": "WWCQ - Playoff Tournament",
+      "country": "",
+      "matches": 3,
+      "teams": 6,
+      "sources": [
+        "espn-global-json"
+      ],
+      "firstKickoff": "2026-11-28T14:00:00.000Z",
+      "lastKickoff": "2026-11-28T19:00:00.000Z"
     },
     {
       "id": "arg-trofeo-de-la-campeones",
