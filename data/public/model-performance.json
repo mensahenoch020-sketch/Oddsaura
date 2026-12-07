@@ -1,95 +1,95 @@
 {
-  "generatedAt": "2026-11-30T14:24:47.155Z",
+  "generatedAt": "2026-12-07T14:12:25.424Z",
   "methodology": "Walk-forward test: every prediction uses only earlier matches with a two-hour completion buffer before kickoff.",
   "matches": 2000,
-  "oneXTwoAccuracy": 0.5215,
-  "over25Accuracy": 0.591,
-  "brierScore": 0.2009355207836939,
-  "rankedProbabilityScore": 0.217517758039164,
-  "logLoss": 1.00757487891561,
+  "oneXTwoAccuracy": 0.513,
+  "over25Accuracy": 0.587,
+  "brierScore": 0.2020280763061694,
+  "rankedProbabilityScore": 0.21796136861952145,
+  "logLoss": 1.0126401325160732,
   "uncertainty": {
     "oneXTwoAccuracy95": {
-      "low": 0.499587,
-      "high": 0.543331
+      "low": 0.49109,
+      "high": 0.53486
     }
   },
   "coverage": {
     "eligibleMatches": 2000,
     "evaluatedMatches": 2000,
     "abstainedMatches": 0,
-    "pricedMatches": 237
+    "pricedMatches": 250
   },
   "holdout": {
     "methodology": "Final 20% chronological slice; excluded from generated calibration and market-blend parameters.",
-    "startsAt": "2026-11-28T15:00:00.000Z",
+    "startsAt": "2026-12-03T00:30:00.000Z",
     "matches": 400,
     "developmentMatches": 1600,
-    "oneXTwoAccuracy": 0.495,
+    "oneXTwoAccuracy": 0.4775,
     "oneXTwoAccuracy95": {
-      "low": 0.446284,
-      "high": 0.543811
+      "low": 0.428997,
+      "high": 0.526431
     },
-    "brierScore": 0.2071392075920785,
-    "rankedProbabilityScore": 0.22539628475700674,
-    "logLoss": 1.0354693006478337
+    "brierScore": 0.2044756584227797,
+    "rankedProbabilityScore": 0.21293042411511898,
+    "logLoss": 1.0222355084365655
   },
   "baseline": {
     "label": "Always predict home win",
     "matches": 2000,
-    "accuracy": 0.4515
+    "accuracy": 0.461
   },
   "pricingAudit": {
     "methodology": "Historical 1X2 closing prices are de-margined before comparison. Model weight 0 is bookmaker-only; 1 is OddsAura-only.",
     "probabilityModels": [
       {
         "modelWeight": 0,
-        "matches": 237,
-        "brier": 0.20158125383932074,
-        "logLoss": 1.0126456856756858
+        "matches": 250,
+        "brier": 0.20173196189667045,
+        "logLoss": 1.0130089210502453
       },
       {
         "modelWeight": 0.25,
-        "matches": 237,
-        "brier": 0.20149243766430422,
-        "logLoss": 1.0115636434876294
+        "matches": 250,
+        "brier": 0.20160492923042933,
+        "logLoss": 1.0120752651130192
       },
       {
         "modelWeight": 1,
-        "matches": 237,
-        "brier": 0.20470800207081538,
-        "logLoss": 1.0233012115362468
+        "matches": 250,
+        "brier": 0.2049194194959828,
+        "logLoss": 1.0245255476730926
       }
     ],
     "favoriteBands": [
       {
         "threshold": 0.55,
-        "picks": 69,
-        "hitRate": 0.6376811594202898,
-        "roi": -0.07724637681159428
+        "picks": 81,
+        "hitRate": 0.654320987654321,
+        "roi": -0.04691358024691372
       },
       {
         "threshold": 0.6,
-        "picks": 45,
-        "hitRate": 0.6666666666666666,
-        "roi": -0.0904444444444443
+        "picks": 55,
+        "hitRate": 0.6545454545454545,
+        "roi": -0.09818181818181816
       },
       {
         "threshold": 0.65,
-        "picks": 23,
-        "hitRate": 0.7391304347826086,
-        "roi": -0.05217391304347823
+        "picks": 27,
+        "hitRate": 0.7407407407407407,
+        "roi": -0.04074074074074053
       },
       {
         "threshold": 0.7,
         "picks": 15,
         "hitRate": 0.7333333333333333,
-        "roi": -0.09733333333333327
+        "roi": -0.10266666666666661
       },
       {
         "threshold": 0.75,
-        "picks": 9,
-        "hitRate": 0.5555555555555556,
-        "roi": -0.34555555555555567
+        "picks": 10,
+        "hitRate": 0.6,
+        "roi": -0.29400000000000015
       }
     ],
     "conclusion": "The bookmaker price is the primary probability baseline. OddsAura acts as a cautious agreement and risk filter; it does not claim a proven pricing edge."
@@ -98,463 +98,463 @@
     {
       "key": "BTTS_YES",
       "matches": 2000,
-      "correct": 1093,
-      "baselineCorrect": 1045,
+      "correct": 1094,
+      "baselineCorrect": 1065,
       "voids": 0,
-      "selected": 1634,
-      "wins": 886,
+      "selected": 1661,
+      "wins": 910,
       "status": "TESTED",
-      "accuracy": 0.5465,
-      "baselineAccuracy": 0.5225,
-      "brier": 0.2497936486966846,
-      "selectedHitRate": 0.5422276621787026
+      "accuracy": 0.547,
+      "baselineAccuracy": 0.5325,
+      "brier": 0.24898255835991207,
+      "selectedHitRate": 0.5478627332931969
     },
     {
       "key": "BTTS_NO",
       "matches": 2000,
-      "correct": 1093,
-      "baselineCorrect": 1045,
+      "correct": 1094,
+      "baselineCorrect": 1065,
       "voids": 0,
-      "selected": 366,
-      "wins": 207,
+      "selected": 339,
+      "wins": 184,
       "status": "TESTED",
-      "accuracy": 0.5465,
-      "baselineAccuracy": 0.5225,
-      "brier": 0.2497936486966846,
-      "selectedHitRate": 0.5655737704918032
+      "accuracy": 0.547,
+      "baselineAccuracy": 0.5325,
+      "brier": 0.24898255835991207,
+      "selectedHitRate": 0.5427728613569321
     },
     {
       "key": "OVER_1_5",
       "matches": 2000,
-      "correct": 1545,
-      "baselineCorrect": 1545,
+      "correct": 1548,
+      "baselineCorrect": 1548,
       "voids": 0,
-      "selected": 2000,
-      "wins": 1545,
+      "selected": 1998,
+      "wins": 1547,
       "status": "TESTED",
-      "accuracy": 0.7725,
-      "baselineAccuracy": 0.7725,
-      "brier": 0.1731999076348242,
-      "selectedHitRate": 0.7725
+      "accuracy": 0.774,
+      "baselineAccuracy": 0.774,
+      "brier": 0.17252982416483725,
+      "selectedHitRate": 0.7742742742742743
     },
     {
       "key": "OVER_2_5",
       "matches": 2000,
-      "correct": 1182,
-      "baselineCorrect": 1130,
+      "correct": 1174,
+      "baselineCorrect": 1149,
       "voids": 0,
-      "selected": 1390,
-      "wins": 851,
+      "selected": 1415,
+      "wins": 869,
       "status": "TESTED",
-      "accuracy": 0.591,
-      "baselineAccuracy": 0.565,
-      "brier": 0.23905049161214026,
-      "selectedHitRate": 0.6122302158273382
+      "accuracy": 0.587,
+      "baselineAccuracy": 0.5745,
+      "brier": 0.2393633472597271,
+      "selectedHitRate": 0.6141342756183745
     },
     {
       "key": "UNDER_3_5",
       "matches": 2000,
-      "correct": 1307,
-      "baselineCorrect": 1292,
+      "correct": 1312,
+      "baselineCorrect": 1302,
       "voids": 0,
-      "selected": 1949,
-      "wins": 1274,
+      "selected": 1950,
+      "wins": 1282,
       "status": "TESTED",
-      "accuracy": 0.6535,
-      "baselineAccuracy": 0.646,
-      "brier": 0.22397581022542046,
-      "selectedHitRate": 0.6536685479733196
+      "accuracy": 0.656,
+      "baselineAccuracy": 0.651,
+      "brier": 0.22312550339062126,
+      "selectedHitRate": 0.6574358974358975
     },
     {
       "key": "DC_1X",
       "matches": 2000,
-      "correct": 1356,
-      "baselineCorrect": 1325,
+      "correct": 1378,
+      "baselineCorrect": 1357,
       "voids": 0,
-      "selected": 1829,
-      "wins": 1255,
+      "selected": 1861,
+      "wins": 1298,
       "status": "TESTED",
-      "accuracy": 0.678,
-      "baselineAccuracy": 0.6625,
-      "brier": 0.2061514633417455,
-      "selectedHitRate": 0.6861673045379989
+      "accuracy": 0.689,
+      "baselineAccuracy": 0.6785,
+      "brier": 0.20307722556447366,
+      "selectedHitRate": 0.6974744760881246
     },
     {
       "key": "DC_X2",
       "matches": 2000,
-      "correct": 1229,
-      "baselineCorrect": 1097,
+      "correct": 1207,
+      "baselineCorrect": 1078,
       "voids": 0,
-      "selected": 1428,
-      "wins": 877,
+      "selected": 1429,
+      "wins": 857,
       "status": "TESTED",
-      "accuracy": 0.6145,
-      "baselineAccuracy": 0.5485,
-      "brier": 0.2288840527365823,
-      "selectedHitRate": 0.6141456582633054
+      "accuracy": 0.6035,
+      "baselineAccuracy": 0.539,
+      "brier": 0.23284551167457063,
+      "selectedHitRate": 0.5997200839748076
     },
     {
       "key": "DC_12",
       "matches": 2000,
-      "correct": 1578,
-      "baselineCorrect": 1578,
+      "correct": 1565,
+      "baselineCorrect": 1565,
       "voids": 0,
       "selected": 2000,
-      "wins": 1578,
+      "wins": 1565,
       "status": "TESTED",
-      "accuracy": 0.789,
-      "baselineAccuracy": 0.789,
-      "brier": 0.1677710462727539,
-      "selectedHitRate": 0.789
+      "accuracy": 0.7825,
+      "baselineAccuracy": 0.7825,
+      "brier": 0.1701614916794639,
+      "selectedHitRate": 0.7825
     },
     {
       "key": "DNB_HOME",
-      "matches": 1578,
-      "correct": 1042,
-      "baselineCorrect": 903,
-      "voids": 422,
-      "selected": 1087,
-      "wins": 727,
+      "matches": 1565,
+      "correct": 1024,
+      "baselineCorrect": 922,
+      "voids": 435,
+      "selected": 1093,
+      "wins": 737,
       "status": "TESTED",
-      "accuracy": 0.6603295310519645,
-      "baselineAccuracy": 0.5722433460076045,
-      "brier": 0.21542583335994556,
-      "selectedHitRate": 0.6688132474701012
+      "accuracy": 0.6543130990415336,
+      "baselineAccuracy": 0.5891373801916933,
+      "brier": 0.2177372142421941,
+      "selectedHitRate": 0.6742909423604757
     },
     {
       "key": "DNB_AWAY",
-      "matches": 1578,
-      "correct": 1042,
-      "baselineCorrect": 903,
-      "voids": 422,
-      "selected": 491,
-      "wins": 315,
+      "matches": 1565,
+      "correct": 1024,
+      "baselineCorrect": 922,
+      "voids": 435,
+      "selected": 472,
+      "wins": 287,
       "status": "TESTED",
-      "accuracy": 0.6603295310519645,
-      "baselineAccuracy": 0.5722433460076045,
-      "brier": 0.21542583335994556,
-      "selectedHitRate": 0.6415478615071283
+      "accuracy": 0.6543130990415336,
+      "baselineAccuracy": 0.5891373801916933,
+      "brier": 0.21773721424219405,
+      "selectedHitRate": 0.6080508474576272
     },
     {
       "key": "HOME_OVER_0_5",
       "matches": 2000,
-      "correct": 1526,
-      "baselineCorrect": 1527,
+      "correct": 1549,
+      "baselineCorrect": 1551,
       "voids": 0,
-      "selected": 1999,
-      "wins": 1526,
+      "selected": 1998,
+      "wins": 1549,
       "status": "TESTED",
-      "accuracy": 0.763,
-      "baselineAccuracy": 0.7635,
-      "brier": 0.1764952340367385,
-      "selectedHitRate": 0.7633816908454227
+      "accuracy": 0.7745,
+      "baselineAccuracy": 0.7755,
+      "brier": 0.17326129213975705,
+      "selectedHitRate": 0.7752752752752753
     },
     {
       "key": "HOME_OVER_1_5",
       "matches": 2000,
-      "correct": 1198,
-      "baselineCorrect": 1070,
+      "correct": 1195,
+      "baselineCorrect": 1054,
       "voids": 0,
-      "selected": 680,
-      "wins": 404,
+      "selected": 707,
+      "wins": 424,
       "status": "TESTED",
-      "accuracy": 0.599,
-      "baselineAccuracy": 0.535,
-      "brier": 0.23775533288979342,
-      "selectedHitRate": 0.5941176470588235
+      "accuracy": 0.5975,
+      "baselineAccuracy": 0.527,
+      "brier": 0.23933418687022653,
+      "selectedHitRate": 0.5997171145685997
     },
     {
       "key": "AWAY_OVER_0_5",
       "matches": 2000,
-      "correct": 1395,
-      "baselineCorrect": 1393,
+      "correct": 1394,
+      "baselineCorrect": 1391,
       "voids": 0,
-      "selected": 1958,
-      "wins": 1373,
+      "selected": 1963,
+      "wins": 1374,
       "status": "TESTED",
-      "accuracy": 0.6975,
-      "baselineAccuracy": 0.6965,
-      "brier": 0.20210061052260853,
-      "selectedHitRate": 0.7012257405515833
+      "accuracy": 0.697,
+      "baselineAccuracy": 0.6955,
+      "brier": 0.20357979907494514,
+      "selectedHitRate": 0.6999490575649516
     },
     {
       "key": "AWAY_OVER_1_5",
       "matches": 2000,
-      "correct": 1287,
-      "baselineCorrect": 1246,
+      "correct": 1300,
+      "baselineCorrect": 1271,
       "voids": 0,
-      "selected": 333,
-      "wins": 187,
+      "selected": 287,
+      "wins": 158,
       "status": "TESTED",
-      "accuracy": 0.6435,
-      "baselineAccuracy": 0.623,
-      "brier": 0.22027648689377707,
-      "selectedHitRate": 0.5615615615615616
+      "accuracy": 0.65,
+      "baselineAccuracy": 0.6355,
+      "brier": 0.21709766929924176,
+      "selectedHitRate": 0.5505226480836237
     },
     {
       "key": "HOME_CLEAN",
       "matches": 2000,
-      "correct": 1395,
-      "baselineCorrect": 1393,
+      "correct": 1394,
+      "baselineCorrect": 1391,
       "voids": 0,
-      "selected": 42,
-      "wins": 22,
+      "selected": 37,
+      "wins": 20,
       "status": "TESTED",
-      "accuracy": 0.6975,
-      "baselineAccuracy": 0.6965,
-      "brier": 0.2021006105226085,
-      "selectedHitRate": 0.5238095238095238
+      "accuracy": 0.697,
+      "baselineAccuracy": 0.6955,
+      "brier": 0.20357979907494508,
+      "selectedHitRate": 0.5405405405405406
     },
     {
       "key": "AWAY_CLEAN",
       "matches": 2000,
-      "correct": 1526,
-      "baselineCorrect": 1527,
+      "correct": 1549,
+      "baselineCorrect": 1551,
       "voids": 0,
-      "selected": 1,
+      "selected": 2,
       "wins": 0,
       "status": "TESTED",
-      "accuracy": 0.763,
-      "baselineAccuracy": 0.7635,
-      "brier": 0.17649523403673853,
+      "accuracy": 0.7745,
+      "baselineAccuracy": 0.7755,
+      "brier": 0.17326129213975697,
       "selectedHitRate": 0
     },
     {
       "key": "HOME_WIN_NIL",
       "matches": 2000,
-      "correct": 1520,
-      "baselineCorrect": 1518,
+      "correct": 1514,
+      "baselineCorrect": 1514,
       "voids": 0,
-      "selected": 6,
-      "wins": 4,
+      "selected": 4,
+      "wins": 2,
       "status": "TESTED",
-      "accuracy": 0.76,
-      "baselineAccuracy": 0.759,
-      "brier": 0.1746329286392555,
-      "selectedHitRate": 0.6666666666666666
+      "accuracy": 0.757,
+      "baselineAccuracy": 0.757,
+      "brier": 0.17803931658644942,
+      "selectedHitRate": 0.5
     },
     {
       "key": "AWAY_WIN_NIL",
       "matches": 2000,
-      "correct": 1652,
-      "baselineCorrect": 1652,
+      "correct": 1674,
+      "baselineCorrect": 1674,
       "voids": 0,
       "selected": 0,
       "wins": 0,
       "status": "TESTED",
-      "accuracy": 0.826,
-      "baselineAccuracy": 0.826,
-      "brier": 0.14020668287338572,
+      "accuracy": 0.837,
+      "baselineAccuracy": 0.837,
+      "brier": 0.1352913928586091,
       "selectedHitRate": null
     },
     {
       "key": "HCP_3WAY_HOME",
-      "matches": 1595,
-      "correct": 1025,
-      "baselineCorrect": 589,
+      "matches": 1567,
+      "correct": 1021,
+      "baselineCorrect": 569,
       "voids": 0,
-      "selected": 295,
-      "wins": 157,
+      "selected": 287,
+      "wins": 155,
       "status": "TESTED",
-      "accuracy": 0.6426332288401254,
-      "baselineAccuracy": 0.36927899686520377,
-      "brier": 0.22097551037093557,
-      "selectedHitRate": 0.5322033898305085
+      "accuracy": 0.6515634971282706,
+      "baselineAccuracy": 0.3631142310146777,
+      "brier": 0.21744206911731748,
+      "selectedHitRate": 0.5400696864111498
     },
     {
       "key": "HCP_3WAY_DRAW",
-      "matches": 1595,
-      "correct": 1233,
-      "baselineCorrect": 362,
+      "matches": 1567,
+      "correct": 1210,
+      "baselineCorrect": 357,
       "voids": 0,
       "selected": 0,
       "wins": 0,
       "status": "TESTED",
-      "accuracy": 0.7730407523510971,
-      "baselineAccuracy": 0.22695924764890282,
-      "brier": 0.17554390068745643,
+      "accuracy": 0.7721761327377153,
+      "baselineAccuracy": 0.22782386726228462,
+      "brier": 0.17575292935249145,
       "selectedHitRate": null
     },
     {
       "key": "HCP_3WAY_AWAY",
-      "matches": 1595,
-      "correct": 973,
-      "baselineCorrect": 644,
+      "matches": 1567,
+      "correct": 950,
+      "baselineCorrect": 641,
       "voids": 0,
-      "selected": 574,
-      "wins": 298,
+      "selected": 590,
+      "wins": 307,
       "status": "TESTED",
-      "accuracy": 0.6100313479623825,
-      "baselineAccuracy": 0.40376175548589344,
-      "brier": 0.22908849156490818,
-      "selectedHitRate": 0.519163763066202
+      "accuracy": 0.6062539885130823,
+      "baselineAccuracy": 0.40906190172303764,
+      "brier": 0.22968775297619382,
+      "selectedHitRate": 0.5203389830508475
     },
     {
       "key": "ASIAN_HOME_P0_5",
       "matches": 2000,
-      "correct": 1356,
-      "baselineCorrect": 1325,
+      "correct": 1378,
+      "baselineCorrect": 1357,
       "voids": 0,
-      "selected": 1829,
-      "wins": 1255,
+      "selected": 1861,
+      "wins": 1298,
       "status": "TESTED",
-      "accuracy": 0.678,
-      "baselineAccuracy": 0.6625,
-      "brier": 0.20615146334174553,
-      "selectedHitRate": 0.6861673045379989
+      "accuracy": 0.689,
+      "baselineAccuracy": 0.6785,
+      "brier": 0.2030772255644736,
+      "selectedHitRate": 0.6974744760881246
     },
     {
       "key": "ASIAN_AWAY_P0_5",
       "matches": 2000,
-      "correct": 1229,
-      "baselineCorrect": 1097,
+      "correct": 1207,
+      "baselineCorrect": 1078,
       "voids": 0,
-      "selected": 1428,
-      "wins": 877,
+      "selected": 1429,
+      "wins": 857,
       "status": "TESTED",
-      "accuracy": 0.6145,
-      "baselineAccuracy": 0.5485,
-      "brier": 0.22888405273658233,
-      "selectedHitRate": 0.6141456582633054
+      "accuracy": 0.6035,
+      "baselineAccuracy": 0.539,
+      "brier": 0.23284551167457065,
+      "selectedHitRate": 0.5997200839748076
     },
     {
       "key": "ASIAN_HOME_P1",
-      "matches": 1661,
-      "correct": 1330,
-      "baselineCorrect": 1325,
-      "voids": 339,
-      "selected": 1656,
-      "wins": 1325,
+      "matches": 1675,
+      "correct": 1359,
+      "baselineCorrect": 1357,
+      "voids": 325,
+      "selected": 1671,
+      "wins": 1356,
       "status": "TESTED",
-      "accuracy": 0.8007224563515954,
-      "baselineAccuracy": 0.7977122215532811,
-      "brier": 0.14750433060718787,
-      "selectedHitRate": 0.8001207729468599
+      "accuracy": 0.8113432835820895,
+      "baselineAccuracy": 0.8101492537313433,
+      "brier": 0.1424457598671663,
+      "selectedHitRate": 0.8114901256732495
     },
     {
       "key": "ASIAN_AWAY_P1",
-      "matches": 1591,
-      "correct": 1127,
-      "baselineCorrect": 1097,
-      "voids": 409,
-      "selected": 1487,
-      "wins": 1060,
+      "matches": 1569,
+      "correct": 1109,
+      "baselineCorrect": 1078,
+      "voids": 431,
+      "selected": 1454,
+      "wins": 1036,
       "status": "TESTED",
-      "accuracy": 0.7083595223130107,
-      "baselineAccuracy": 0.6895034569453174,
-      "brier": 0.19295467214010403,
-      "selectedHitRate": 0.7128446536650975
+      "accuracy": 0.7068196303377948,
+      "baselineAccuracy": 0.687061822817081,
+      "brier": 0.19472849034251352,
+      "selectedHitRate": 0.7125171939477304
     },
     {
       "key": "ASIAN_HOME_P1_5",
       "matches": 2000,
-      "correct": 1664,
-      "baselineCorrect": 1664,
+      "correct": 1682,
+      "baselineCorrect": 1682,
       "voids": 0,
       "selected": 2000,
-      "wins": 1664,
+      "wins": 1682,
       "status": "TESTED",
-      "accuracy": 0.832,
-      "baselineAccuracy": 0.832,
-      "brier": 0.13205149705413982,
-      "selectedHitRate": 0.832
+      "accuracy": 0.841,
+      "baselineAccuracy": 0.841,
+      "brier": 0.12734952624193355,
+      "selectedHitRate": 0.841
     },
     {
       "key": "ASIAN_AWAY_P1_5",
       "matches": 2000,
-      "correct": 1507,
-      "baselineCorrect": 1506,
+      "correct": 1513,
+      "baselineCorrect": 1509,
       "voids": 0,
-      "selected": 1983,
-      "wins": 1498,
+      "selected": 1980,
+      "wins": 1501,
       "status": "TESTED",
-      "accuracy": 0.7535,
-      "baselineAccuracy": 0.753,
-      "brier": 0.17407376060278854,
-      "selectedHitRate": 0.7554210791729703
+      "accuracy": 0.7565,
+      "baselineAccuracy": 0.7545,
+      "brier": 0.17340267621552852,
+      "selectedHitRate": 0.7580808080808081
     },
     {
       "key": "ASIAN_HOME_M0_5",
       "matches": 2000,
-      "correct": 1229,
-      "baselineCorrect": 903,
+      "correct": 1207,
+      "baselineCorrect": 922,
       "voids": 0,
-      "selected": 572,
-      "wins": 352,
+      "selected": 571,
+      "wins": 350,
       "status": "TESTED",
-      "accuracy": 0.6145,
-      "baselineAccuracy": 0.4515,
-      "brier": 0.22888405273658233,
-      "selectedHitRate": 0.6153846153846154
+      "accuracy": 0.6035,
+      "baselineAccuracy": 0.461,
+      "brier": 0.2328455116745706,
+      "selectedHitRate": 0.6129597197898424
     },
     {
       "key": "ASIAN_AWAY_M0_5",
       "matches": 2000,
-      "correct": 1356,
-      "baselineCorrect": 675,
+      "correct": 1378,
+      "baselineCorrect": 643,
       "voids": 0,
-      "selected": 171,
-      "wins": 101,
+      "selected": 139,
+      "wins": 80,
       "status": "TESTED",
-      "accuracy": 0.678,
-      "baselineAccuracy": 0.3375,
-      "brier": 0.20615146334174553,
-      "selectedHitRate": 0.5906432748538012
+      "accuracy": 0.689,
+      "baselineAccuracy": 0.3215,
+      "brier": 0.20307722556447363,
+      "selectedHitRate": 0.5755395683453237
     },
     {
       "key": "ASIAN_HOME_M1",
-      "matches": 1591,
-      "correct": 1127,
-      "baselineCorrect": 494,
-      "voids": 409,
-      "selected": 104,
-      "wins": 67,
+      "matches": 1569,
+      "correct": 1109,
+      "baselineCorrect": 491,
+      "voids": 431,
+      "selected": 115,
+      "wins": 73,
       "status": "TESTED",
-      "accuracy": 0.7083595223130107,
-      "baselineAccuracy": 0.3104965430546826,
-      "brier": 0.1929546721401041,
-      "selectedHitRate": 0.6442307692307693
+      "accuracy": 0.7068196303377948,
+      "baselineAccuracy": 0.31293817718291905,
+      "brier": 0.19472849034251352,
+      "selectedHitRate": 0.6347826086956522
     },
     {
       "key": "ASIAN_AWAY_M1",
-      "matches": 1661,
-      "correct": 1330,
-      "baselineCorrect": 336,
-      "voids": 339,
-      "selected": 5,
-      "wins": 5,
+      "matches": 1675,
+      "correct": 1359,
+      "baselineCorrect": 318,
+      "voids": 325,
+      "selected": 4,
+      "wins": 3,
       "status": "TESTED",
-      "accuracy": 0.8007224563515954,
-      "baselineAccuracy": 0.20228777844671886,
-      "brier": 0.1475043306071879,
-      "selectedHitRate": 1
+      "accuracy": 0.8113432835820895,
+      "baselineAccuracy": 0.18985074626865672,
+      "brier": 0.14244575986716626,
+      "selectedHitRate": 0.75
     },
     {
       "key": "ASIAN_HOME_M1_5",
       "matches": 2000,
-      "correct": 1507,
-      "baselineCorrect": 494,
+      "correct": 1513,
+      "baselineCorrect": 491,
       "voids": 0,
-      "selected": 17,
-      "wins": 9,
+      "selected": 20,
+      "wins": 12,
       "status": "TESTED",
-      "accuracy": 0.7535,
-      "baselineAccuracy": 0.247,
-      "brier": 0.1740737606027886,
-      "selectedHitRate": 0.5294117647058824
+      "accuracy": 0.7565,
+      "baselineAccuracy": 0.2455,
+      "brier": 0.1734026762155285,
+      "selectedHitRate": 0.6
     },
     {
       "key": "ASIAN_AWAY_M1_5",
       "matches": 2000,
-      "correct": 1664,
-      "baselineCorrect": 336,
+      "correct": 1682,
+      "baselineCorrect": 318,
       "voids": 0,
       "selected": 0,
       "wins": 0,
       "status": "TESTED",
-      "accuracy": 0.832,
-      "baselineAccuracy": 0.168,
-      "brier": 0.13205149705413985,
+      "accuracy": 0.841,
+      "baselineAccuracy": 0.159,
+      "brier": 0.12734952624193355,
       "selectedHitRate": null
     }
   ],
@@ -568,33 +568,33 @@
   "calibration": [
     {
       "from": 0.3,
-      "predictions": 356,
-      "wins": 155,
-      "actualRate": 0.4353932584269663
+      "predictions": 404,
+      "wins": 170,
+      "actualRate": 0.4207920792079208
     },
     {
       "from": 0.4,
-      "predictions": 901,
-      "wins": 435,
-      "actualRate": 0.4827968923418424
+      "predictions": 886,
+      "wins": 426,
+      "actualRate": 0.48081264108352145
     },
     {
       "from": 0.5,
-      "predictions": 553,
-      "wins": 316,
-      "actualRate": 0.5714285714285714
+      "predictions": 505,
+      "wins": 287,
+      "actualRate": 0.5683168316831683
     },
     {
       "from": 0.6,
-      "predictions": 163,
-      "wins": 118,
-      "actualRate": 0.7239263803680982
+      "predictions": 174,
+      "wins": 119,
+      "actualRate": 0.6839080459770115
     },
     {
       "from": 0.7,
-      "predictions": 25,
-      "wins": 17,
-      "actualRate": 0.68
+      "predictions": 29,
+      "wins": 22,
+      "actualRate": 0.7586206896551724
     },
     {
       "from": 0.8,
@@ -605,102 +605,130 @@
   ],
   "leagues": [
     {
-      "id": "fra-coupe-de-france",
-      "name": "French Coupe de France",
-      "matches": 134,
-      "correct": 67,
-      "accuracy": 0.5
-    },
-    {
-      "id": "scoped-ncaa-women-s-soccer-usa-ncaa-w-1",
-      "name": "NCAA Women's Soccer",
-      "matches": 102,
-      "correct": 59,
-      "accuracy": 0.5784313725490197
-    },
-    {
-      "id": "usa-ncaa-m-1",
-      "name": "NCAA Men's Soccer",
-      "matches": 69,
-      "correct": 40,
-      "accuracy": 0.5797101449275363
-    },
-    {
-      "id": "eng-4",
-      "name": "League Two",
-      "matches": 67,
-      "correct": 33,
-      "accuracy": 0.4925373134328358
-    },
-    {
       "id": "scoped-u-17-world-cup-fifa-world-u17",
       "name": "U-17 World Cup",
-      "matches": 64,
-      "correct": 39,
-      "accuracy": 0.609375
+      "matches": 80,
+      "correct": 49,
+      "accuracy": 0.6125
     },
     {
       "id": "eng-2",
       "name": "Championship",
-      "matches": 64,
-      "correct": 31,
-      "accuracy": 0.484375
+      "matches": 76,
+      "correct": 37,
+      "accuracy": 0.4868421052631579
     },
     {
       "id": "eng-3",
-      "name": "English League One",
-      "matches": 59,
-      "correct": 24,
-      "accuracy": 0.4067796610169492
-    },
-    {
-      "id": "club-friendly",
-      "name": "Club Friendly",
-      "matches": 47,
-      "correct": 22,
-      "accuracy": 0.46808510638297873
-    },
-    {
-      "id": "eng-5",
-      "name": "English Conference",
-      "matches": 46,
+      "name": "League One",
+      "matches": 74,
       "correct": 29,
-      "accuracy": 0.6304347826086957
+      "accuracy": 0.3918918918918919
     },
     {
-      "id": "esp-2",
-      "name": "Spanish LALIGA 2",
+      "id": "eng-4",
+      "name": "League Two",
+      "matches": 69,
+      "correct": 31,
+      "accuracy": 0.4492753623188406
+    },
+    {
+      "id": "scoped-women-s-international-friendly-fifa-friendly-w",
+      "name": "Women's International Friendly",
+      "matches": 56,
+      "correct": 37,
+      "accuracy": 0.6607142857142857
+    },
+    {
+      "id": "scoped-ncaa-women-s-soccer-usa-ncaa-w-1",
+      "name": "NCAA Women's Soccer",
+      "matches": 52,
+      "correct": 30,
+      "accuracy": 0.5769230769230769
+    },
+    {
+      "id": "eng.1",
+      "name": "Premier League",
+      "matches": 52,
+      "correct": 24,
+      "accuracy": 0.46153846153846156
+    },
+    {
+      "id": "esp.1",
+      "name": "La Liga",
+      "matches": 47,
+      "correct": 23,
+      "accuracy": 0.48936170212765956
+    },
+    {
+      "id": "fra-coupe-de-france",
+      "name": "French Coupe de France",
+      "matches": 46,
+      "correct": 19,
+      "accuracy": 0.41304347826086957
+    },
+    {
+      "id": "ita-2",
+      "name": "Serie B",
+      "matches": 45,
+      "correct": 15,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "id": "ger-2",
+      "name": "2. Bundesliga",
       "matches": 44,
       "correct": 22,
       "accuracy": 0.5
     },
     {
-      "id": "uefa-nations",
-      "name": "UEFA Nations League",
-      "matches": 40,
+      "id": "usa-ncaa-m-1",
+      "name": "NCAA Men's Soccer",
+      "matches": 43,
       "correct": 25,
-      "accuracy": 0.625
+      "accuracy": 0.5813953488372093
     },
     {
-      "id": "caf-nations-qual",
-      "name": "African Nations Cup Qualifying",
+      "id": "ger.1",
+      "name": "Bundesliga",
+      "matches": 43,
+      "correct": 23,
+      "accuracy": 0.5348837209302325
+    },
+    {
+      "id": "eng-5",
+      "name": "English Conference",
+      "matches": 43,
+      "correct": 26,
+      "accuracy": 0.6046511627906976
+    },
+    {
+      "id": "esp-2",
+      "name": "Spanish LALIGA 2",
+      "matches": 39,
+      "correct": 17,
+      "accuracy": 0.4358974358974359
+    },
+    {
+      "id": "jpn-1",
+      "name": "Japanese J League",
       "matches": 37,
-      "correct": 18,
-      "accuracy": 0.4864864864864865
+      "correct": 14,
+      "accuracy": 0.3783783783783784
     },
     {
-      "id": "fifa-friendly",
-      "name": "International Friendly",
+      "id": "bra-1",
+      "name": "Brazilian Futebol",
       "matches": 36,
-      "correct": 18,
-      "accuracy": 0.5
+      "correct": 21,
+      "accuracy": 0.5833333333333334
     },
     {
-      "id": "ger-2",
-      "name": "2. Bundesliga",
-      "matches": 35,
-      "correct": 18,
-      "accuracy": 0.5142857142857142
+      "id": "ned.1",
+      "name": "Eredivisie",
+      "matches": 36,
+      "correct": 19,
+      "accuracy": 0.5277777777777778
     },
     {
       "id": "bel-1",
@@ -710,109 +738,123 @@
       "accuracy": 0.42857142857142855
     },
     {
-      "id": "ger.1",
-      "name": "Bundesliga",
+      "id": "esp-copa-del-rey",
+      "name": "Spanish Copa del Rey",
       "matches": 34,
-      "correct": 17,
-      "accuracy": 0.5
-    },
-    {
-      "id": "ita-2",
-      "name": "Serie B",
-      "matches": 34,
-      "correct": 12,
-      "accuracy": 0.35294117647058826
-    },
-    {
-      "id": "esp.1",
-      "name": "La Liga",
-      "matches": 33,
-      "correct": 14,
-      "accuracy": 0.42424242424242425
-    },
-    {
-      "id": "eng.1",
-      "name": "Premier League",
-      "matches": 29,
-      "correct": 15,
-      "accuracy": 0.5172413793103449
-    },
-    {
-      "id": "bra-1",
-      "name": "Brazilian Futebol",
-      "matches": 28,
-      "correct": 17,
-      "accuracy": 0.6071428571428571
-    },
-    {
-      "id": "ned.1",
-      "name": "Eredivisie",
-      "matches": 28,
-      "correct": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "id": "jpn-1",
-      "name": "Japanese J League",
-      "matches": 27,
-      "correct": 12,
-      "accuracy": 0.4444444444444444
-    },
-    {
-      "id": "scoped-women-s-fa-cup-eng-w-fa",
-      "name": "Women's FA Cup",
-      "matches": 26,
-      "correct": 10,
-      "accuracy": 0.38461538461538464
+      "correct": 16,
+      "accuracy": 0.47058823529411764
     },
     {
       "id": "fra.1",
       "name": "Ligue 1",
-      "matches": 25,
-      "correct": 10,
-      "accuracy": 0.4
-    },
-    {
-      "id": "concacaf-nations-league",
-      "name": "Concacaf Nations League",
-      "matches": 24,
-      "correct": 12,
-      "accuracy": 0.5
+      "matches": 34,
+      "correct": 13,
+      "accuracy": 0.38235294117647056
     },
     {
       "id": "tur.1",
       "name": "Süper Lig",
+      "matches": 34,
+      "correct": 22,
+      "accuracy": 0.6470588235294118
+    },
+    {
+      "id": "ita.1",
+      "name": "Italian Serie A",
+      "matches": 30,
+      "correct": 19,
+      "accuracy": 0.6333333333333333
+    },
+    {
+      "id": "sco-1",
+      "name": "Scottish Premiership",
+      "matches": 28,
+      "correct": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "id": "bol-1",
+      "name": "Bolivian Liga Profesional",
+      "matches": 27,
+      "correct": 15,
+      "accuracy": 0.5555555555555556
+    },
+    {
+      "id": "gre-1",
+      "name": "Greek Super League",
+      "matches": 26,
+      "correct": 19,
+      "accuracy": 0.7307692307692307
+    },
+    {
+      "id": "usa-1",
+      "name": "MLS",
+      "matches": 24,
+      "correct": 13,
+      "accuracy": 0.5416666666666666
+    },
+    {
+      "id": "chi-1",
+      "name": "Chilean Primera División",
+      "matches": 24,
+      "correct": 13,
+      "accuracy": 0.5416666666666666
+    },
+    {
+      "id": "cup",
+      "name": "AFC Champions League Two",
       "matches": 24,
       "correct": 17,
       "accuracy": 0.7083333333333334
     },
     {
-      "id": "col-1",
-      "name": "Colombian Fútbol Profesional",
-      "matches": 22,
-      "correct": 12,
-      "accuracy": 0.5454545454545454
+      "id": "rus-1",
+      "name": "Russian Premier League",
+      "matches": 23,
+      "correct": 7,
+      "accuracy": 0.30434782608695654
+    },
+    {
+      "id": "nor-1",
+      "name": "Norwegian Tippeligaen",
+      "matches": 23,
+      "correct": 11,
+      "accuracy": 0.4782608695652174
+    },
+    {
+      "id": "fra-2",
+      "name": "Ligue 2",
+      "matches": 23,
+      "correct": 6,
+      "accuracy": 0.2608695652173913
     },
     {
       "id": "ned-2",
       "name": "Dutch Eerste Divisie",
-      "matches": 22,
+      "matches": 23,
       "correct": 12,
-      "accuracy": 0.5454545454545454
+      "accuracy": 0.5217391304347826
     },
     {
-      "id": "gre-1",
-      "name": "Greek Super League",
+      "id": "mex-1",
+      "name": "Mexican Liga MX",
       "matches": 21,
-      "correct": 15,
-      "accuracy": 0.7142857142857143
+      "correct": 8,
+      "accuracy": 0.38095238095238093
     },
     {
-      "id": "ita.1",
-      "name": "Italian Serie A",
+      "id": "por.1",
+      "name": "Primeira Liga",
+      "matches": 21,
+      "correct": 10,
+      "accuracy": 0.47619047619047616
+    },
+    {
+      "id": "col-1",
+      "name": "Colombian Fútbol Profesional",
       "matches": 20,
-      "correct": 15,
-      "accuracy": 0.75
+      "correct": 9,
+      "accuracy": 0.45
     },
     {
       "id": "sco-tennents",
@@ -822,25 +864,39 @@
       "accuracy": 0.4
     },
     {
-      "id": "gua-1",
-      "name": "Liga Nacional de Guatemala",
+      "id": "ksa.1",
+      "name": "Saudi Pro League",
       "matches": 19,
       "correct": 12,
       "accuracy": 0.631578947368421
     },
     {
-      "id": "scoped-women-s-international-friendly-fifa-friendly-w",
-      "name": "Women's International Friendly",
+      "id": "eng-fa",
+      "name": "English FA Cup",
       "matches": 19,
-      "correct": 12,
-      "accuracy": 0.631578947368421
+      "correct": 10,
+      "accuracy": 0.5263157894736842
     },
     {
-      "id": "mex-1",
-      "name": "Mexican Liga MX",
+      "id": "ecu-1",
+      "name": "Ecuadoran Primera A",
       "matches": 18,
-      "correct": 8,
-      "accuracy": 0.4444444444444444
+      "correct": 7,
+      "accuracy": 0.3888888888888889
+    },
+    {
+      "id": "aut-1",
+      "name": "Austrian Bundesliga",
+      "matches": 18,
+      "correct": 9,
+      "accuracy": 0.5
+    },
+    {
+      "id": "champions",
+      "name": "AFC Champions League",
+      "matches": 18,
+      "correct": 13,
+      "accuracy": 0.7222222222222222
     },
     {
       "id": "uefa-champions",
@@ -864,32 +920,25 @@
       "accuracy": 0.5555555555555556
     },
     {
-      "id": "slv-1",
-      "name": "Primera División de El Salvador",
+      "id": "gua-1",
+      "name": "Liga Nacional de Guatemala",
       "matches": 17,
-      "correct": 8,
-      "accuracy": 0.47058823529411764
+      "correct": 11,
+      "accuracy": 0.6470588235294118
     },
     {
-      "id": "usa-1",
-      "name": "MLS",
-      "matches": 17,
+      "id": "ind-1",
+      "name": "Indian Super League",
+      "matches": 16,
+      "correct": 7,
+      "accuracy": 0.4375
+    },
+    {
+      "id": "par-1",
+      "name": "Primera División de Paraguay",
+      "matches": 16,
       "correct": 9,
-      "accuracy": 0.5294117647058824
-    },
-    {
-      "id": "ind-2",
-      "name": "Indian Football League",
-      "matches": 16,
-      "correct": 6,
-      "accuracy": 0.375
-    },
-    {
-      "id": "arg-2",
-      "name": "Nacional B de Argentina",
-      "matches": 16,
-      "correct": 5,
-      "accuracy": 0.3125
+      "accuracy": 0.5625
     },
     {
       "id": "por-taca-portugal",
@@ -899,74 +948,46 @@
       "accuracy": 0.5625
     },
     {
-      "id": "chi-1",
-      "name": "Chilean Primera División",
+      "id": "hon-1",
+      "name": "Primera División de Honduras",
       "matches": 16,
-      "correct": 11,
-      "accuracy": 0.6875
+      "correct": 8,
+      "accuracy": 0.5
     },
     {
-      "id": "sco-1",
-      "name": "Scottish Premiership",
-      "matches": 16,
-      "correct": 9,
-      "accuracy": 0.5625
-    },
-    {
-      "id": "cup",
-      "name": "AFC Champions League Two",
+      "id": "caf-confed",
+      "name": "CAF Confederation Cup",
       "matches": 16,
       "correct": 12,
       "accuracy": 0.75
     },
     {
-      "id": "esp-w-1",
-      "name": "Liga F",
-      "matches": 15,
+      "id": "caf-champions",
+      "name": "CAF Champions League",
+      "matches": 16,
       "correct": 6,
-      "accuracy": 0.4
+      "accuracy": 0.375
     },
     {
-      "id": "sco-2",
-      "name": "Scottish Championship",
-      "matches": 15,
-      "correct": 11,
-      "accuracy": 0.7333333333333333
+      "id": "scoped-fifa-women-s-world-cup-qualifying-uefa-fifa-wworldq-uefa",
+      "name": "FIFA Women's World Cup Qualifying - UEFA",
+      "matches": 16,
+      "correct": 10,
+      "accuracy": 0.625
     },
     {
-      "id": "rus-1",
-      "name": "Russian Premier League",
+      "id": "den-1",
+      "name": "Danish SAS-Ligaen",
       "matches": 15,
       "correct": 5,
       "accuracy": 0.3333333333333333
     },
     {
-      "id": "nor-1",
-      "name": "Norwegian Tippeligaen",
-      "matches": 15,
-      "correct": 8,
-      "accuracy": 0.5333333333333333
-    },
-    {
-      "id": "fra-2",
-      "name": "Ligue 2",
-      "matches": 15,
-      "correct": 6,
-      "accuracy": 0.4
-    },
-    {
-      "id": "uru-1",
-      "name": "Liga AUF Uruguaya",
+      "id": "sco-2",
+      "name": "Scottish Championship",
       "matches": 14,
-      "correct": 4,
-      "accuracy": 0.2857142857142857
-    },
-    {
-      "id": "scoped-fa-women-s-super-league-eng-w-1",
-      "name": "FA Women's Super League",
-      "matches": 14,
-      "correct": 5,
-      "accuracy": 0.35714285714285715
+      "correct": 9,
+      "accuracy": 0.6428571428571429
     },
     {
       "id": "swe-1",
@@ -976,50 +997,50 @@
       "accuracy": 0.2857142857142857
     },
     {
-      "id": "bol-1",
-      "name": "Bolivian Liga Profesional",
+      "id": "rsa-1",
+      "name": "South African Premiership",
       "matches": 14,
-      "correct": 9,
-      "accuracy": 0.6428571428571429
+      "correct": 6,
+      "accuracy": 0.42857142857142855
     },
     {
-      "id": "bra-2",
-      "name": "Brasileirao B",
+      "id": "arg-1",
+      "name": "Argentine Primera División",
       "matches": 13,
+      "correct": 6,
+      "accuracy": 0.46153846153846156
+    },
+    {
+      "id": "ind-2",
+      "name": "Indian Football League",
+      "matches": 12,
+      "correct": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "id": "club-friendly",
+      "name": "Club Friendly",
+      "matches": 12,
       "correct": 8,
-      "accuracy": 0.6153846153846154
+      "accuracy": 0.6666666666666666
     },
     {
-      "id": "scoped-men-s-u-21-friendly-fifa-friendly-u21",
-      "name": "Men's U-21 Friendly",
-      "matches": 13,
-      "correct": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "id": "fra-w-1",
-      "name": "Division 1 Féminine",
+      "id": "arg-2",
+      "name": "Nacional B de Argentina",
       "matches": 12,
-      "correct": 11,
-      "accuracy": 0.9166666666666666
+      "correct": 4,
+      "accuracy": 0.3333333333333333
     },
     {
-      "id": "ecu-1",
-      "name": "Ecuadoran Primera A",
+      "id": "slv-1",
+      "name": "Primera División de El Salvador",
       "matches": 12,
-      "correct": 3,
-      "accuracy": 0.25
+      "correct": 6,
+      "accuracy": 0.5
     },
     {
-      "id": "aut-1",
-      "name": "Austrian Bundesliga",
-      "matches": 12,
-      "correct": 7,
-      "accuracy": 0.5833333333333334
-    },
-    {
-      "id": "hon-1",
-      "name": "Primera División de Honduras",
+      "id": "ned-cup",
+      "name": "Dutch Cup",
       "matches": 12,
       "correct": 5,
       "accuracy": 0.4166666666666667
@@ -1032,88 +1053,32 @@
       "accuracy": 0.6363636363636364
     },
     {
-      "id": "arg-1",
-      "name": "Argentine Primera División",
-      "matches": 11,
-      "correct": 5,
-      "accuracy": 0.45454545454545453
-    },
-    {
-      "id": "por.1",
-      "name": "Primeira Liga",
-      "matches": 11,
-      "correct": 5,
-      "accuracy": 0.45454545454545453
-    },
-    {
-      "id": "scoped-uefa-women-s-champions-league-uefa-wchampions",
-      "name": "UEFA Women's Champions League",
+      "id": "aus-1",
+      "name": "Australian A-League",
       "matches": 10,
-      "correct": 6,
-      "accuracy": 0.6
+      "correct": 4,
+      "accuracy": 0.4
     },
     {
       "id": "usa-w-usl-1",
       "name": "USL Super League",
       "matches": 10,
-      "correct": 5,
-      "accuracy": 0.5
-    },
-    {
-      "id": "arg-3",
-      "name": "Primera División B de Argentina",
-      "matches": 10,
-      "correct": 8,
-      "accuracy": 0.8
-    },
-    {
-      "id": "ned-w-1",
-      "name": "Dutch Vrouwen Eredivisie",
-      "matches": 10,
-      "correct": 3,
-      "accuracy": 0.3
-    },
-    {
-      "id": "ind-1",
-      "name": "Indian Super League",
-      "matches": 10,
       "correct": 4,
       "accuracy": 0.4
     },
     {
-      "id": "ksa.1",
-      "name": "Saudi Pro League",
-      "matches": 10,
-      "correct": 7,
-      "accuracy": 0.7
-    },
-    {
-      "id": "den-1",
-      "name": "Danish SAS-Ligaen",
-      "matches": 10,
-      "correct": 4,
-      "accuracy": 0.4
-    },
-    {
-      "id": "par-1",
-      "name": "Primera División de Paraguay",
-      "matches": 10,
-      "correct": 6,
-      "accuracy": 0.6
-    },
-    {
-      "id": "champions",
-      "name": "AFC Champions League",
-      "matches": 10,
-      "correct": 8,
-      "accuracy": 0.8
-    },
-    {
-      "id": "scoped-women-s-australian-league-aus-w-1",
-      "name": "Women's Australian League",
+      "id": "scoped-uefa-women-s-champions-league-uefa-wchampions",
+      "name": "UEFA Women's Champions League",
       "matches": 9,
-      "correct": 4,
-      "accuracy": 0.4444444444444444
+      "correct": 6,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "id": "uru-1",
+      "name": "Liga AUF Uruguaya",
+      "matches": 9,
+      "correct": 3,
+      "accuracy": 0.3333333333333333
     },
     {
       "id": "crc-1",
@@ -1123,11 +1088,18 @@
       "accuracy": 0.7777777777777778
     },
     {
-      "id": "rsa-1",
-      "name": "South African Premiership",
+      "id": "fifa-wwcq-ply",
+      "name": "WWCQ - Playoff Tournament",
+      "matches": 9,
+      "correct": 6,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "id": "arg-3",
+      "name": "Primera División B de Argentina",
       "matches": 8,
-      "correct": 4,
-      "accuracy": 0.5
+      "correct": 5,
+      "accuracy": 0.625
     },
     {
       "id": "sco-challenge",
@@ -1137,53 +1109,53 @@
       "accuracy": 0.5
     },
     {
-      "id": "caf-champions",
-      "name": "CAF Champions League",
+      "id": "ger-dfb-pokal",
+      "name": "German DFB Pokal",
       "matches": 8,
       "correct": 4,
       "accuracy": 0.5
     },
     {
-      "id": "esp-copa-de-la-reina",
-      "name": "Spanish Copa de la Reina",
+      "id": "esp-w-1",
+      "name": "Liga F",
       "matches": 7,
-      "correct": 3,
-      "accuracy": 0.42857142857142855
+      "correct": 5,
+      "accuracy": 0.7142857142857143
     },
     {
-      "id": "esp-copa-del-rey",
-      "name": "Spanish Copa del Rey",
-      "matches": 7,
-      "correct": 4,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "id": "per-1",
-      "name": "Peruvian Primera Profesional",
-      "matches": 7,
-      "correct": 3,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "id": "aus-1",
-      "name": "Australian A-League",
+      "id": "scoped-fa-women-s-super-league-eng-w-1",
+      "name": "FA Women's Super League",
       "matches": 7,
       "correct": 2,
       "accuracy": 0.2857142857142857
     },
     {
-      "id": "caf-confed",
-      "name": "CAF Confederation Cup",
-      "matches": 7,
-      "correct": 6,
-      "accuracy": 0.8571428571428571
+      "id": "esp-copa-de-la-reina",
+      "name": "Spanish Copa de la Reina",
+      "matches": 6,
+      "correct": 3,
+      "accuracy": 0.5
     },
     {
-      "id": "scoped-uefa-european-under-21-championship-qualifying-uefa-euro-u21-qual",
-      "name": "UEFA European Under-21 Championship Qualifying",
+      "id": "per-1",
+      "name": "Peruvian Primera Profesional",
       "matches": 6,
-      "correct": 1,
-      "accuracy": 0.16666666666666666
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "id": "fra-w-1",
+      "name": "Division 1 Féminine",
+      "matches": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "id": "scoped-concacaf-w-championship-concacaf-womens-championship",
+      "name": "Concacaf W Championship",
+      "matches": 6,
+      "correct": 3,
+      "accuracy": 0.5
     },
     {
       "id": "ven-1",
@@ -1193,32 +1165,39 @@
       "accuracy": 0.4
     },
     {
-      "id": "bol-copa",
-      "name": "Copa Bolivia",
-      "matches": 5,
-      "correct": 2,
-      "accuracy": 0.4
-    },
-    {
-      "id": "mex-2",
-      "name": "Mexican Ascenso MX",
+      "id": "ned-w-1",
+      "name": "Dutch Vrouwen Eredivisie",
       "matches": 5,
       "correct": 3,
       "accuracy": 0.6
     },
     {
-      "id": "eng-trophy",
-      "name": "Johnstone's Paint Trophy",
-      "matches": 5,
-      "correct": 5,
-      "accuracy": 1
+      "id": "scoped-women-s-australian-league-aus-w-1",
+      "name": "Women's Australian League",
+      "matches": 4,
+      "correct": 2,
+      "accuracy": 0.5
     },
     {
-      "id": "mex-w-1",
-      "name": "Liga MX Femenil",
+      "id": "swe-1-promotion-relegation",
+      "name": "Swedish Allsvenskan Pro/Rel",
       "matches": 4,
       "correct": 1,
       "accuracy": 0.25
+    },
+    {
+      "id": "bra-2",
+      "name": "Brasileirao B",
+      "matches": 4,
+      "correct": 2,
+      "accuracy": 0.5
+    },
+    {
+      "id": "eng-trophy",
+      "name": "Johnstone's Paint Trophy",
+      "matches": 4,
+      "correct": 4,
+      "accuracy": 1
     },
     {
       "id": "scoped-concacaf-womens-championship-concacaf-womens-championship",
@@ -1228,71 +1207,85 @@
       "accuracy": 1
     },
     {
-      "id": "saff-championship",
-      "name": "SAFF Championship",
+      "id": "nor-1-promotion-relegation",
+      "name": "Norwegian Eliteserien Pro/Rel",
+      "matches": 3,
+      "correct": 3,
+      "accuracy": 1
+    },
+    {
+      "id": "chi-copa-chi",
+      "name": "Copa Chile",
       "matches": 3,
       "correct": 1,
       "accuracy": 0.3333333333333333
     },
     {
-      "id": "usa-nwsl",
-      "name": "NWSL",
-      "matches": 3,
-      "correct": 1,
-      "accuracy": 0.3333333333333333
-    },
-    {
-      "id": "fifa-wwcq-ply",
-      "name": "WWCQ - Playoff Tournament",
+      "id": "ita-coppa-italia",
+      "name": "Italian Coppa Italia",
       "matches": 3,
       "correct": 2,
       "accuracy": 0.6666666666666666
     },
     {
-      "id": "usa-usl-1",
-      "name": "USL Championship",
-      "matches": 2,
-      "correct": 0,
-      "accuracy": 0
-    },
-    {
-      "id": "col-copa",
-      "name": "Copa Águila",
-      "matches": 2,
-      "correct": 0,
-      "accuracy": 0
-    },
-    {
-      "id": "swe-1-promotion-relegation",
-      "name": "Swedish Allsvenskan Pro/Rel",
+      "id": "bol-copa",
+      "name": "Copa Bolivia",
       "matches": 2,
       "correct": 1,
       "accuracy": 0.5
     },
     {
-      "id": "nor-1-promotion-relegation",
-      "name": "Norwegian Eliteserien Pro/Rel",
+      "id": "mex-2",
+      "name": "Mexican Ascenso MX",
       "matches": 2,
       "correct": 2,
       "accuracy": 1
     },
     {
-      "id": "arg-supercopa",
-      "name": "Argentine Supercopa",
-      "matches": 1,
+      "id": "scoped-women-s-fa-cup-eng-w-fa",
+      "name": "Women's FA Cup",
+      "matches": 2,
       "correct": 1,
-      "accuracy": 1
+      "accuracy": 0.5
     },
     {
-      "id": "can-w-nsl",
-      "name": "Northern Super League",
+      "id": "concacaf-central-american-cup",
+      "name": "Central American Cup",
+      "matches": 2,
+      "correct": 1,
+      "accuracy": 0.5
+    },
+    {
+      "id": "concacaf-nations-league",
+      "name": "Concacaf Nations League",
       "matches": 1,
       "correct": 0,
       "accuracy": 0
     },
     {
-      "id": "nonfifa",
-      "name": "Non-FIFA Friendly",
+      "id": "usa-usl-1",
+      "name": "USL Championship",
+      "matches": 1,
+      "correct": 0,
+      "accuracy": 0
+    },
+    {
+      "id": "conmebol-sudamericana",
+      "name": "CONMEBOL Sudamericana",
+      "matches": 1,
+      "correct": 1,
+      "accuracy": 1
+    },
+    {
+      "id": "usa-nwsl",
+      "name": "NWSL",
+      "matches": 1,
+      "correct": 0,
+      "accuracy": 0
+    },
+    {
+      "id": "conmebol-libertadores",
+      "name": "CONMEBOL Libertadores",
       "matches": 1,
       "correct": 1,
       "accuracy": 1
@@ -1305,29 +1298,8 @@
       "accuracy": 1
     },
     {
-      "id": "usa-usl-l1",
-      "name": "USL League One",
-      "matches": 1,
-      "correct": 1,
-      "accuracy": 1
-    },
-    {
-      "id": "conmebol-sudamericana",
-      "name": "CONMEBOL Sudamericana",
-      "matches": 1,
-      "correct": 1,
-      "accuracy": 1
-    },
-    {
-      "id": "chi-copa-chi",
-      "name": "Copa Chile",
-      "matches": 1,
-      "correct": 0,
-      "accuracy": 0
-    },
-    {
-      "id": "conmebol-libertadores",
-      "name": "CONMEBOL Libertadores",
+      "id": "bra-copa-do-brazil",
+      "name": "Copa Do Brazil",
       "matches": 1,
       "correct": 1,
       "accuracy": 1
